@@ -44,17 +44,17 @@
         compatible = "zmk,combos";
         combo_unpair {
             timeout-ms = <50>;
-            key-positions = <0 2>;
+            key-positions = <1 5>;
             bindings = <&unbind_bt 0 0>;
         };
         combo_reset {
             timeout-ms = <50>;
-            key-positions = <1 4>;
+            key-positions = <0 3>;
             bindings = <&mreset 0 0>;
         };
         combo_bootloader {
             timeout-ms = <50>;
-            key-positions = <0 2 4>;
+            key-positions = <1 2 5>;
             bindings = <&mbootloader 0 0>;
         };
     };
@@ -66,8 +66,9 @@
 
         default_layer {
             bindings = <
-            &kp ESC &kp UP_ARROW &kp ENTER
+                           &kp UP_ARROW   &kp ESC
             &kp LEFT_ARROW &kp DOWN_ARROW &kp RIGHT_ARROW
+                                          &kp ENTER
             >;
         };
     };
